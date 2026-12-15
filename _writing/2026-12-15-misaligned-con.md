@@ -58,7 +58,7 @@ The talks were varied and I found them all really interesting. I unfortunately h
 
 As an absolute newbie to the community, the environment was friendly and welcoming. I did not feel intimidated asking questions or talking to people with great experience in the field. My networking skills can definitely be improved, but I had interesting conversations.
 
-And it's impossible to talk about it without mentioning the venue: the Churchill War Rooms, part of the Imperial War Museum in London. I had never been before and, to be entirely honest, didn't even know they still existed and were open to the public. Going in just after the morning commute rush felt slightly surreal, like stepping into The Darkest Hours (which I must have seen at least 5 times).
+And it's impossible to talk about it without mentioning the venue: the Churchill War Rooms, part of the Imperial War Museum in London. I had never been before and, to be entirely honest, didn't even know they still existed and were open to the public. Going in just after the morning commute rush felt slightly surreal, like stepping into The Darkest Hour (which I must have seen at least five times).
 
 ## My key takeaways
 
