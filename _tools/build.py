@@ -62,6 +62,7 @@ SOCIAL = [
     ("https://www.linkedin.com/in/fconcharamirez", "fa-brands fa-linkedin", "LinkedIn", "LinkedIn"),
     ("https://scholar.google.com/citations?hl=en&amp;user=6_H07wkAAAAJ&amp;view_op=list_works&amp;sortby=pubdate",
      "fa-brands fa-google-scholar", "Google Scholar", "Google Scholar"),
+    ("https://www.lesswrong.com/users/francisca-concha-ramirez", "fa-regular fa-compass", "LessWrong", "LessWrong"),
 ]
 
 DESCRIPTION = {
@@ -269,14 +270,13 @@ page("index.html", None, """
 
       <h1><span class="prompt">&gt;</span> <span id="greeting" class="typed">hello, world 👋✨</span></h1>
 
-      <p class="lede">I'm <strong>Francisca Concha-Ramírez</strong>, a Senior Data Engineer at
-      <a href="https://bezerocarbon.com/" target="_blank" rel="noopener">BeZero Carbon</a>. I build internal and
-      customer-facing applied AI products for ratings scientists and voluntary carbon market investors.</p>
+      <p class="lede">I'm <strong>Francisca Concha-Ramírez</strong>, a data engineer who builds applied AI products for scientific teams and their customers. I'm increasingly focused on AI safety research.</p>
 
       <dl class="rows">
         <div class="row">
           <dt>before</dt>
-          <dd><p>Product and Marketing Insights at <a href="https://www.schroders.com" target="_blank" rel="noopener">Schroders</a>,
+          <dd><p>Senior Data Engineer at <a href="https://www.bezerocarbon.com" target="_blank" rel="noopener">BeZero Carbon</a>, were I built internal and
+      customer-facing applied AI products for ratings scientists and voluntary carbon market investors. Product and Marketing Insights at <a href="https://www.schroders.com" target="_blank" rel="noopener">Schroders</a>,
           and Bidding and Attribution at <a href="http://lyst.co.uk" target="_blank" rel="noopener">LYST</a>, where I developed,
           deployed and maintained machine learning models to make paid marketing investment more efficient.</p></dd>
         </div>
